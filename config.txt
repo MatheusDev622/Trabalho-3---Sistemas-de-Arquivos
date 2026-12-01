@@ -1,0 +1,19 @@
+# Caso de teste do enunciado (secao 5). Rode: python main.py config.txt
+metodo=todos
+blocos=16
+tam_bloco=512
+tam_ponteiro=4
+politica=first
+compactacao=nao
+diretos=4
+arquivos=0
+---
+criar A 1500
+criar B 2048
+criar C 1000
+remover B
+criar D 3000
+criar E 2500
+ler D 2600
+mapa
+estat

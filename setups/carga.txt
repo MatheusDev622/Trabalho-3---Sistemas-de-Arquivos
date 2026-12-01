@@ -1,0 +1,14 @@
+# Carga automatica: mesmo workload nos 4 mecanismos, disco novo e vazio
+metodo=todos
+blocos=4096
+tam_bloco=512
+tam_ponteiro=4
+politica=first
+compactacao=nao
+diretos=12
+arquivos=1000
+tam_min=1024
+tam_max=32768
+distribuicao=uniforme
+prob_remocao=0.4
+semente=42
