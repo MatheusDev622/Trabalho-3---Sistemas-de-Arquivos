@@ -1,0 +1,4 @@
+__pycache__/ 
+*.pyc 
+*.pyo 
+docs/GUIA_DEFESA.md 
