@@ -36,7 +36,7 @@ Sem argumento, `main.py` lê `config.txt`. Comandos: `criar <nome> <tamanho>`, `
 - **Dentro dos blocos do disco simulado:** ponteiro "próximo" da encadeada (p bytes de cada bloco) e blocos indiretos dos i-nodes (minúscula no mapa).
 
 ## Decisões
-- nº de blocos = teto(tamanho / bytes úteis) (os slides escrevem ⌊⌋, mas o resultado do PDF exige teto: B=2048 -> 5 blocos na encadeada).
+- nº de blocos = teto(tamanho / bytes úteis) 
 - Compactação: só com `compactacao=sim` **e** quando a criação falharia por fragmentação externa (nunca a cada criação).
 - Falha de i-node por exceder D + B/p + (B/p)^2 blocos é contada à parte ("limite de endereçamento").
 - Espalhamento = nº de trechos contíguos entre TODOS os blocos do arquivo (dados + indiretos).
